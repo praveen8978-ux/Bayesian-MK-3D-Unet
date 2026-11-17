@@ -75,3 +75,16 @@ evaluation/additional_metrics/*.txt
 
 # Generated Stage 3 validation outputs
 stage3/ground_truth_validation_v1/
+# Temporary backups
+*.bak
+*.bak_*
+*.backup
+*.backup_*
+
+# Generated evaluation diagnostics
+evaluation/diagnostics_case098_stage2_prob_v1/
+evaluation/inference_smoke_test_case157/
+evaluation/inference_smoke_test_case157_corrected/
+
+# Accidental root-level file
+/earch-oriented*
